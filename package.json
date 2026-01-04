@@ -1,0 +1,52 @@
+{
+  "name": "@matthitachi/react-heatmap",
+  "version": "1.0.0",
+  "description": "A flexible, customizable calendar heatmap component for React, inspired by GitHub's contribution graph",
+  "main": "index.ts",
+  "types": "types.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "react",
+    "heatmap",
+    "calendar",
+    "contribution-graph",
+    "github",
+    "visualization",
+    "chart",
+    "typescript",
+    "component"
+  ],
+  "author": "Matthre Adiorho",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0",
+    "sass": "^1.60.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthitachi/react-heatmap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/matthitachi/react-heatmap/issues"
+  },
+  "homepage": "https://github.com/matthitachi/react-heatmap#readme",
+  "files": [
+    "Heatmap.tsx",
+    "types.ts",
+    "styles.module.scss",
+    "index.ts",
+    "README.md"
+  ]
+}
+
